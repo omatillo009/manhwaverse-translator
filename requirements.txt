@@ -1,0 +1,8 @@
+aiogram
+Pillow
+pytesseract
+PyMuPDF
+pdf2image
+python-dotenv
+aiohttp
+argostranslate
